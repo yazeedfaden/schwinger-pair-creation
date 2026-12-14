@@ -1,0 +1,202 @@
+{
+  "name": "schwinger field off, t = 1.5",
+  "n_qubits": 4,
+  "circuit": "circuit.qpy",
+  "parameters": {
+    "m": 1.0,
+    "J": 2.0,
+    "ell": 0.0,
+    "w": 1.0,
+    "time": 1.5,
+    "steps": 3
+  },
+  "operators": {
+    "pair_number": {
+      "units": "",
+      "constant": 1.0,
+      "terms": [
+        [
+          "IIIZ",
+          -0.25
+        ],
+        [
+          "IIZI",
+          0.25
+        ],
+        [
+          "IZII",
+          -0.25
+        ],
+        [
+          "ZIII",
+          0.25
+        ]
+      ]
+    },
+    "electric_energy": {
+      "units": "w",
+      "constant": 4.0,
+      "terms": [
+        [
+          "IIIZ",
+          -2.0
+        ],
+        [
+          "IIZZ",
+          2.0
+        ],
+        [
+          "IZIZ",
+          1.0
+        ],
+        [
+          "IIZI",
+          -1.0
+        ],
+        [
+          "IZZI",
+          1.0
+        ],
+        [
+          "IZII",
+          -1.0
+        ]
+      ]
+    },
+    "energy": {
+      "units": "w",
+      "constant": 4.0,
+      "terms": [
+        [
+          "IIIZ",
+          -2.5
+        ],
+        [
+          "IIZI",
+          -0.5
+        ],
+        [
+          "IZII",
+          -1.5
+        ],
+        [
+          "ZIII",
+          0.5
+        ],
+        [
+          "IIZZ",
+          2.0
+        ],
+        [
+          "IZIZ",
+          1.0
+        ],
+        [
+          "IZZI",
+          1.0
+        ],
+        [
+          "IIXX",
+          0.5
+        ],
+        [
+          "IIYY",
+          0.5
+        ],
+        [
+          "XXII",
+          0.5
+        ],
+        [
+          "YYII",
+          0.5
+        ],
+        [
+          "IXXI",
+          0.5
+        ],
+        [
+          "IYYI",
+          0.5
+        ]
+      ]
+    },
+    "link_1": {
+      "units": "",
+      "constant": 0.0,
+      "terms": [
+        [
+          "IIIZ",
+          -0.5
+        ],
+        [
+          "IIZI",
+          -0.5
+        ]
+      ]
+    },
+    "link_2": {
+      "units": "",
+      "constant": 0.5,
+      "terms": [
+        [
+          "IIIZ",
+          -0.5
+        ],
+        [
+          "IIZI",
+          -0.5
+        ],
+        [
+          "IZII",
+          -0.5
+        ]
+      ]
+    }
+  },
+  "quantities": [
+    {
+      "id": "pair_number",
+      "kind": "mean",
+      "operators": [
+        "pair_number"
+      ]
+    },
+    {
+      "id": "electric_energy",
+      "kind": "mean",
+      "operators": [
+        "electric_energy"
+      ]
+    },
+    {
+      "id": "energy",
+      "kind": "mean",
+      "operators": [
+        "energy"
+      ]
+    },
+    {
+      "id": "pair_number_variance",
+      "kind": "variance",
+      "operators": [
+        "pair_number"
+      ]
+    },
+    {
+      "id": "link_correlation",
+      "kind": "covariance",
+      "operators": [
+        "link_1",
+        "link_2"
+      ]
+    }
+  ],
+  "exact": {
+    "pair_number": 0.15660184258105114,
+    "electric_energy": 0.3377294758044851,
+    "energy": -1.9189488412381746,
+    "pair_number_variance": 0.14112367576551008,
+    "link_correlation": 0.009080360450998089
+  }
+}

@@ -1,0 +1,7 @@
+numpy==2.5.4
+scipy==1.18.1
+matplotlib==3.11.2
+qiskit==2.5.2
+qiskit-aer==0.17.2
+qiskit-ibm-runtime==0.50.0
+pytest==9.1.1
